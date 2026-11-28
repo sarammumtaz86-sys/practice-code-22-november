@@ -6,6 +6,14 @@ while True:
 
   choice = input("Choose an option (1-3): ")
 
+  while True:
+  print("\n--- Temperature Converter ---")
+  print("1. Celsius to Fahrenheit")
+  print("2. Fahrenheit to Celsius")
+  print("3. Exit")
+
+  choice = input("Choose an option (1-3): ")
+
   if choice == "1":
     try:
       c = float(input("Enter temperature in Celsius: "))
@@ -27,4 +35,5 @@ while True:
     break
 
   else:
-    print("Please choose 1, 2, or 3.")
+    print("Please choose 1, 2, or 3.")while True:
+ 
